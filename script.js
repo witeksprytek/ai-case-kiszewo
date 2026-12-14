@@ -117,9 +117,81 @@
     el.addEventListener('click', closeLightbox);
   });
 
+  // 5. Mascot gallery pose + animation switch + mascot lightbox
+  const poseButtons = Array.from(document.querySelectorAll('.segmented-btn[data-pose]'));
+  const animateMascotsBtn = document.getElementById('animateMascotsBtn');
+  const mascotCards = Array.from(document.querySelectorAll('.mascot-card'));
+  const mascotLightbox = document.getElementById('mascotLightbox');
+  const mascotLightboxTitle = document.getElementById('mascotLightboxTitle');
+  const mascotModalStanding = document.getElementById('mascotModalStanding');
+  const mascotModalSleeping = document.getElementById('mascotModalSleeping');
+
+  let currentPose = 'standing';
+  let animateMascots = false;
+
+  const updateMascotImages = () => {
+    const suffix = animateMascots ? '-anim.webp' : '.webp';
+    mascotCards.forEach((card) => {
+      const id = card.getAttribute('data-mascot');
+      const img = card.querySelector('.mascot-img');
+      if (id && img) {
+        img.src = `mascots/${id}-${currentPose}${suffix}`;
+      }
+    });
+  };
+
+  poseButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const pose = btn.getAttribute('data-pose');
+      if (!pose || pose === currentPose) return;
+      currentPose = pose;
+      poseButtons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      updateMascotImages();
+    });
+  });
+
+  animateMascotsBtn?.addEventListener('click', () => {
+    animateMascots = !animateMascots;
+    animateMascotsBtn.classList.toggle('is-active', animateMascots);
+    animateMascotsBtn.setAttribute('aria-pressed', String(animateMascots));
+    updateMascotImages();
+  });
+
+  const closeMascotLightbox = () => {
+    if (!mascotLightbox) return;
+    mascotLightbox.hidden = true;
+    document.body.style.overflow = '';
+  };
+
+  mascotCards.forEach((card) => {
+    card.addEventListener('click', () => {
+      const id = card.getAttribute('data-mascot');
+      const name = card.getAttribute('data-mascot-name') || '';
+      if (!id || !mascotLightbox || !mascotLightboxTitle || !mascotModalStanding || !mascotModalSleeping) return;
+
+      mascotLightboxTitle.textContent = name;
+      mascotModalStanding.src = `mascots/${id}-standing-anim.webp`;
+      mascotModalStanding.alt = `${name} — poza stojąca`;
+      mascotModalSleeping.src = `mascots/${id}-sleeping-anim.webp`;
+      mascotModalSleeping.alt = `${name} — poza śpiąca`;
+
+      mascotLightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  mascotLightbox?.querySelectorAll('[data-close-mascot-lightbox]').forEach((el) => {
+    el.addEventListener('click', closeMascotLightbox);
+  });
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightbox && !lightbox.hidden) {
-      closeLightbox();
+    if (e.key === 'Escape') {
+      if (lightbox && !lightbox.hidden) closeLightbox();
+      if (mascotLightbox && !mascotLightbox.hidden) closeMascotLightbox();
     }
   });
 })();

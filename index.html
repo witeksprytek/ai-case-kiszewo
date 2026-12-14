@@ -22,6 +22,7 @@
 
       <nav class="nav" aria-label="Nawigacja strony">
         <a href="#prompty" class="nav-link">Prompty</a>
+        <a href="#maskotki" class="nav-link">Maskotki</a>
         <a href="#efekty" class="nav-link">Efekty</a>
         <button type="button" class="theme-toggle" id="themeToggle" aria-label="Przełącz motyw kolorystyczny" title="Przełącz motyw">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -52,8 +53,8 @@
             <dd>ChatGPT · Claude · Gemini · Muse</dd>
           </div>
           <div class="meta-item">
-            <dt>Liczba promptów</dt>
-            <dd>2 (brief + korekta)</dd>
+            <dt>Materiał źródłowy</dt>
+            <dd>2 prompty · 5 maskotek psów</dd>
           </div>
           <div class="meta-item">
             <dt>Cel</dt>
@@ -120,13 +121,126 @@
       </div>
     </section>
 
-    <!-- Section 2: Results -->
-    <section id="efekty" class="section section--results">
+    <!-- Section 2: Source Mascots -->
+    <section id="maskotki" class="section section--mascots">
       <div class="container">
         <div class="section-head section-head--row">
           <div>
             <div class="section-label">
               <span class="section-num">02</span>
+              <h2>Maskotki źródłowe</h2>
+            </div>
+            <p class="section-desc">5 psów ratowniczych przekazanych modelom jako wzorce umaszczenia, rysów i proporcji.</p>
+          </div>
+
+          <div class="mascot-controls">
+            <div class="segmented" role="group" aria-label="Poza maskotek">
+              <button type="button" class="segmented-btn is-active" data-pose="standing" aria-pressed="true">Stojące</button>
+              <button type="button" class="segmented-btn" data-pose="sleeping" aria-pressed="false">Śpiące</button>
+            </div>
+            <button type="button" class="action-btn action-btn--compact" id="animateMascotsBtn" aria-pressed="false">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Animacja</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mascots-grid">
+          <button type="button" class="mascot-card" data-mascot="ciara" data-mascot-name="Ciara">
+            <div class="mascot-stage">
+              <img class="mascot-img" src="mascots/ciara-standing.webp" alt="Maskotka psa Ciara — wzorzec źródłowy" loading="lazy">
+            </div>
+            <div class="mascot-footer">
+              <span class="mascot-name">Ciara</span>
+              <span class="mascot-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="mascot-card" data-mascot="emi" data-mascot-name="Emi">
+            <div class="mascot-stage">
+              <img class="mascot-img" src="mascots/emi-standing.webp" alt="Maskotka psa Emi — wzorzec źródłowy" loading="lazy">
+            </div>
+            <div class="mascot-footer">
+              <span class="mascot-name">Emi</span>
+              <span class="mascot-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="mascot-card" data-mascot="hela" data-mascot-name="Hela">
+            <div class="mascot-stage">
+              <img class="mascot-img" src="mascots/hela-standing.webp" alt="Maskotka psa Hela — wzorzec źródłowy" loading="lazy">
+            </div>
+            <div class="mascot-footer">
+              <span class="mascot-name">Hela</span>
+              <span class="mascot-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="mascot-card" data-mascot="nestor" data-mascot-name="Nestor">
+            <div class="mascot-stage">
+              <img class="mascot-img" src="mascots/nestor-standing.webp" alt="Maskotka psa Nestor — wzorzec źródłowy" loading="lazy">
+            </div>
+            <div class="mascot-footer">
+              <span class="mascot-name">Nestor</span>
+              <span class="mascot-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="mascot-card" data-mascot="zorza" data-mascot-name="Zorza">
+            <div class="mascot-stage">
+              <img class="mascot-img" src="mascots/zorza-standing.webp" alt="Maskotka psa Zorza — wzorzec źródłowy" loading="lazy">
+            </div>
+            <div class="mascot-footer">
+              <span class="mascot-name">Zorza</span>
+              <span class="mascot-zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Results -->
+    <section id="efekty" class="section section--results">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <div class="section-label">
+              <span class="section-num">03</span>
               <h2>Efekty</h2>
             </div>
             <p class="section-desc">Rozwiązania wygenerowane przez 4 różne modele AI.</p>
@@ -314,7 +428,7 @@
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
+  <!-- Video Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
     <div class="lightbox-backdrop" data-close-lightbox></div>
     <div class="lightbox-dialog">
@@ -329,6 +443,35 @@
       </div>
       <div class="lightbox-body">
         <video id="lightboxVideo" controls playsinline loop></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mascot Lightbox Modal -->
+  <div class="lightbox" id="mascotLightbox" role="dialog" aria-modal="true" aria-labelledby="mascotLightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-close-mascot-lightbox></div>
+    <div class="lightbox-dialog lightbox-dialog--mascot">
+      <div class="lightbox-header">
+        <div>
+          <h3 id="mascotLightboxTitle" class="lightbox-title"></h3>
+          <p class="lightbox-sub">Wzorzec źródłowy · obie pozy animowane</p>
+        </div>
+        <button type="button" class="lightbox-close" data-close-mascot-lightbox aria-label="Zamknij podgląd maskotki">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="mascot-modal-body">
+        <figure class="mascot-modal-tile">
+          <img id="mascotModalStanding" src="" alt="">
+          <figcaption>Poza stojąca</figcaption>
+        </figure>
+        <figure class="mascot-modal-tile">
+          <img id="mascotModalSleeping" src="" alt="">
+          <figcaption>Poza śpiąca</figcaption>
+        </figure>
       </div>
     </div>
   </div>
