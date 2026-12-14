@@ -175,9 +175,9 @@
 
       mascotLightboxTitle.textContent = name;
       mascotModalStanding.src = `mascots/${id}-standing-anim.webp`;
-      mascotModalStanding.alt = `${name} — poza stojąca`;
+      mascotModalStanding.alt = `${name} na stojąco`;
       mascotModalSleeping.src = `mascots/${id}-sleeping-anim.webp`;
-      mascotModalSleeping.alt = `${name} — poza śpiąca`;
+      mascotModalSleeping.alt = `${name} śpi`;
 
       mascotLightbox.hidden = false;
       document.body.style.overflow = 'hidden';
