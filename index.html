@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <header class="topbar">
@@ -122,7 +122,7 @@
     </section>
 
     <!-- Section 2: Source Mascots -->
-    <section id="maskotki" class="section section--mascots">
+    <section id="maskotki" class="section section--compact section--mascots">
       <div class="container">
         <div class="section-head section-head--row">
           <div>
@@ -130,105 +130,55 @@
               <span class="section-num">02</span>
               <h2>Maskotki</h2>
             </div>
-            <p class="section-desc">Pięć psów, które trafiły do modeli jako wzór. Kliknij dowolnego, żeby zobaczyć obie wersje w powiększeniu.</p>
+            <p class="section-desc">Pięć psów, które trafiły do modeli jako wzór. Kliknij dowolnego, żeby powiększyć obie wersje.</p>
           </div>
 
           <div class="mascot-controls">
-            <div class="segmented" role="group" aria-label="Poza maskotek">
-              <button type="button" class="segmented-btn is-active" data-pose="standing" aria-pressed="true">Stojące</button>
-              <button type="button" class="segmented-btn" data-pose="sleeping" aria-pressed="false">Śpiące</button>
+            <div class="pill-switch" role="group" aria-label="Poza maskotek">
+              <button type="button" class="pill-option is-active" data-pose="standing" aria-pressed="true">Stojące</button>
+              <button type="button" class="pill-option" data-pose="sleeping" aria-pressed="false">Śpiące</button>
             </div>
-            <button type="button" class="action-btn action-btn--compact" id="animateMascotsBtn" aria-pressed="false">
+            <button type="button" class="action-btn action-btn--pill" id="animateMascotsBtn" aria-pressed="false">
               <span class="status-dot" aria-hidden="true"></span>
               <span>Animowane</span>
             </button>
           </div>
         </div>
 
-        <div class="mascots-grid">
-          <button type="button" class="mascot-card" data-mascot="ciara" data-mascot-name="Ciara">
-            <div class="mascot-stage">
+        <div class="mascot-strip">
+          <button type="button" class="mascot-tile" data-mascot="ciara" data-mascot-name="Ciara">
+            <span class="mascot-thumb">
               <img class="mascot-img" src="mascots/ciara-standing.webp" alt="Ciara — maskotka psa" loading="lazy">
-            </div>
-            <div class="mascot-footer">
-              <span class="mascot-name">Ciara</span>
-              <span class="mascot-zoom" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <polyline points="9 21 3 21 3 15"></polyline>
-                  <line x1="21" y1="3" x2="14" y2="10"></line>
-                  <line x1="3" y1="21" x2="10" y2="14"></line>
-                </svg>
-              </span>
-            </div>
+            </span>
+            <span class="mascot-name">Ciara</span>
           </button>
 
-          <button type="button" class="mascot-card" data-mascot="emi" data-mascot-name="Emi">
-            <div class="mascot-stage">
+          <button type="button" class="mascot-tile" data-mascot="emi" data-mascot-name="Emi">
+            <span class="mascot-thumb">
               <img class="mascot-img" src="mascots/emi-standing.webp" alt="Emi — maskotka psa" loading="lazy">
-            </div>
-            <div class="mascot-footer">
-              <span class="mascot-name">Emi</span>
-              <span class="mascot-zoom" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <polyline points="9 21 3 21 3 15"></polyline>
-                  <line x1="21" y1="3" x2="14" y2="10"></line>
-                  <line x1="3" y1="21" x2="10" y2="14"></line>
-                </svg>
-              </span>
-            </div>
+            </span>
+            <span class="mascot-name">Emi</span>
           </button>
 
-          <button type="button" class="mascot-card" data-mascot="hela" data-mascot-name="Hela">
-            <div class="mascot-stage">
+          <button type="button" class="mascot-tile" data-mascot="hela" data-mascot-name="Hela">
+            <span class="mascot-thumb">
               <img class="mascot-img" src="mascots/hela-standing.webp" alt="Hela — maskotka psa" loading="lazy">
-            </div>
-            <div class="mascot-footer">
-              <span class="mascot-name">Hela</span>
-              <span class="mascot-zoom" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <polyline points="9 21 3 21 3 15"></polyline>
-                  <line x1="21" y1="3" x2="14" y2="10"></line>
-                  <line x1="3" y1="21" x2="10" y2="14"></line>
-                </svg>
-              </span>
-            </div>
+            </span>
+            <span class="mascot-name">Hela</span>
           </button>
 
-          <button type="button" class="mascot-card" data-mascot="nestor" data-mascot-name="Nestor">
-            <div class="mascot-stage">
+          <button type="button" class="mascot-tile" data-mascot="nestor" data-mascot-name="Nestor">
+            <span class="mascot-thumb">
               <img class="mascot-img" src="mascots/nestor-standing.webp" alt="Nestor — maskotka psa" loading="lazy">
-            </div>
-            <div class="mascot-footer">
-              <span class="mascot-name">Nestor</span>
-              <span class="mascot-zoom" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <polyline points="9 21 3 21 3 15"></polyline>
-                  <line x1="21" y1="3" x2="14" y2="10"></line>
-                  <line x1="3" y1="21" x2="10" y2="14"></line>
-                </svg>
-              </span>
-            </div>
+            </span>
+            <span class="mascot-name">Nestor</span>
           </button>
 
-          <button type="button" class="mascot-card" data-mascot="zorza" data-mascot-name="Zorza">
-            <div class="mascot-stage">
+          <button type="button" class="mascot-tile" data-mascot="zorza" data-mascot-name="Zorza">
+            <span class="mascot-thumb">
               <img class="mascot-img" src="mascots/zorza-standing.webp" alt="Zorza — maskotka psa" loading="lazy">
-            </div>
-            <div class="mascot-footer">
-              <span class="mascot-name">Zorza</span>
-              <span class="mascot-zoom" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <polyline points="9 21 3 21 3 15"></polyline>
-                  <line x1="21" y1="3" x2="14" y2="10"></line>
-                  <line x1="3" y1="21" x2="10" y2="14"></line>
-                </svg>
-              </span>
-            </div>
+            </span>
+            <span class="mascot-name">Zorza</span>
           </button>
         </div>
       </div>
@@ -423,8 +373,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>GPR OSP Kiszewo · grudzień 2026</span>
-      <span>ChatGPT, Claude, Gemini, Muse</span>
+      <span>© 2026 witeksprytek · Wszystkie prawa zastrzeżone.</span>
+      <span>GPR OSP Kiszewo · ChatGPT, Claude, Gemini, Muse</span>
     </div>
   </footer>
 
@@ -476,6 +426,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

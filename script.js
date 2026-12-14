@@ -118,9 +118,9 @@
   });
 
   // 5. Mascot gallery pose + animation switch + mascot lightbox
-  const poseButtons = Array.from(document.querySelectorAll('.segmented-btn[data-pose]'));
+  const poseButtons = Array.from(document.querySelectorAll('.pill-option[data-pose]'));
   const animateMascotsBtn = document.getElementById('animateMascotsBtn');
-  const mascotCards = Array.from(document.querySelectorAll('.mascot-card'));
+  const mascotCards = Array.from(document.querySelectorAll('.mascot-tile'));
   const mascotLightbox = document.getElementById('mascotLightbox');
   const mascotLightboxTitle = document.getElementById('mascotLightboxTitle');
   const mascotModalStanding = document.getElementById('mascotModalStanding');
