@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Case Study — GPR OSP Kiszewo</title>
+  <meta name="description" content="Porównanie czterech modeli AI (ChatGPT, Claude, Gemini, Muse) na jednym briefie kreatywnym — świąteczna animacja dla GPR OSP Kiszewo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>AI Case Study</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub">GPR OSP Kiszewo</span>
+      </a>
+
+      <nav class="nav" aria-label="Nawigacja strony">
+        <a href="#prompty" class="nav-link">Prompty</a>
+        <a href="#efekty" class="nav-link">Efekty</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Przełącz motyw kolorystyczny" title="Przełącz motyw">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Case study · 14.12.2026</p>
+        <h1 class="hero-title">Życzenia świąteczne<br>GPR OSP Kiszewo</h1>
+        <p class="hero-lead">
+          Ten sam brief kreatywny, dwie iteracje promptu i cztery niezależne realizacje wideo przygotowane przez różne modele AI.
+        </p>
+
+        <dl class="meta-strip">
+          <div class="meta-item">
+            <dt>Modele</dt>
+            <dd>ChatGPT · Claude · Gemini · Muse</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Liczba promptów</dt>
+            <dd>2 (brief + korekta)</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Cel</dt>
+            <dd>Animacja na Instagram, Facebook i WhatsApp</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Section 1: Prompts -->
+    <section id="prompty" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="section-num">01</span>
+            <h2>Treść promptów</h2>
+          </div>
+          <p class="section-desc">Dokładne polecenia przekazane modelom w dwóch krokach.</p>
+        </div>
+
+        <div class="prompts-grid">
+          <article class="prompt-card">
+            <div class="prompt-head">
+              <div class="prompt-title-group">
+                <span class="prompt-badge">Prompt 01</span>
+                <span class="prompt-role">Brief początkowy</span>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="prompt-1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Kopiuj</span>
+              </button>
+            </div>
+            <div class="prompt-body" id="prompt-1">
+              <p>Wciel się w rolę dyrektora kreatywnego i stwórz „Kierunek: dom” — krótkie życzenia świąteczne od GPR OSP Kiszewo na Instagram, Facebook i WhatsApp. Główna metafora: w zimową noc ślady łap biegną z różnych stron i zbiegają się przy jednym oświetlonym oknie. Obraz ma wywoływać poczucie ulgi i ciepła, które daje dobry powrót.</p>
+              <p>Użyj załączonych maskotek jako wzorców konkretnych psów. Zachowaj ich umaszczenie, rysy i proporcje. Pokaż wszystkich przekazanych bohaterów w skali pozwalającej ich rozpoznać. Każdy pies ma mieć swoje miejsce.</p>
+              <p>Kierunek wizualny: nocny granat, matowa faktura śniegu, pojedyncze bursztynowe światło. Filmowa głębia i oszczędna kompozycja. Bez choinek, czapek Mikołaja, brokatu.</p>
+              <p>W formie animacji.</p>
+            </div>
+          </article>
+
+          <article class="prompt-card prompt-card--followup">
+            <div class="prompt-head">
+              <div class="prompt-title-group">
+                <span class="prompt-badge prompt-badge--accent">Prompt 02</span>
+                <span class="prompt-role">Korekta tekstu</span>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="prompt-2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Kopiuj</span>
+              </button>
+            </div>
+            <div class="prompt-body" id="prompt-2">
+              <p>Zmień tekst z kierunek dom na życzenia świąteczne pasujące do klimatu. Prosto. Krótko.</p>
+              <p>Dobrych powrotów wyrzuć kompletnie</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Results -->
+    <section id="efekty" class="section section--results">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <div class="section-label">
+              <span class="section-num">02</span>
+              <h2>Efekty</h2>
+            </div>
+            <p class="section-desc">Rozwiązania wygenerowane przez 4 różne modele AI.</p>
+          </div>
+
+          <div class="results-actions">
+            <button type="button" class="action-btn" id="playAllBtn">
+              <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4"></polygon>
+              </svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+                <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+              </svg>
+              <span>Odtwórz wszystkie</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="llm-grid">
+          <!-- 1. ChatGPT -->
+          <article class="llm-card">
+            <header class="llm-header">
+              <div class="llm-identity">
+                <div class="llm-logo llm-logo--openai" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="llm-name">ChatGPT</h3>
+                  <p class="llm-maker">OpenAI</p>
+                </div>
+              </div>
+              <div class="llm-meta">
+                <span class="spec-pill">9:16 · 0:20</span>
+                <button type="button" class="expand-btn" data-expand-video="videos/chatgpt.mp4" data-expand-title="ChatGPT — OpenAI" aria-label="Powiększ film ChatGPT" title="Powiększ">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+            </header>
+
+            <div class="video-stage">
+              <video class="case-video" controls playsinline preload="metadata" loop>
+                <source src="videos/chatgpt.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje odtwarzania wideo HTML5.
+              </video>
+            </div>
+          </article>
+
+          <!-- 2. Claude -->
+          <article class="llm-card">
+            <header class="llm-header">
+              <div class="llm-identity">
+                <div class="llm-logo llm-logo--claude" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="llm-name">Claude</h3>
+                  <p class="llm-maker">Anthropic</p>
+                </div>
+              </div>
+              <div class="llm-meta">
+                <span class="spec-pill">9:16 · 0:16</span>
+                <button type="button" class="expand-btn" data-expand-video="videos/claude.mp4" data-expand-title="Claude — Anthropic" aria-label="Powiększ film Claude" title="Powiększ">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+            </header>
+
+            <div class="video-stage">
+              <video class="case-video" controls playsinline preload="metadata" loop>
+                <source src="videos/claude.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje odtwarzania wideo HTML5.
+              </video>
+            </div>
+          </article>
+
+          <!-- 3. Gemini -->
+          <article class="llm-card">
+            <header class="llm-header">
+              <div class="llm-identity">
+                <div class="llm-logo llm-logo--gemini" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <defs>
+                      <linearGradient id="geminiGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#1C69FF"/>
+                        <stop offset="48%" stop-color="#6B74F7"/>
+                        <stop offset="80%" stop-color="#B06CE1"/>
+                        <stop offset="100%" stop-color="#E06777"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M12 1C12 7.075 7.075 12 1 12C7.075 12 12 16.925 12 23C12 16.925 16.925 12 23 12C16.925 12 12 7.075 12 1Z" fill="url(#geminiGrad)"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="llm-name">Gemini</h3>
+                  <p class="llm-maker">Google</p>
+                </div>
+              </div>
+              <div class="llm-meta">
+                <span class="spec-pill">16:9 · 0:10 · Audio</span>
+                <button type="button" class="expand-btn" data-expand-video="videos/gemini.mp4" data-expand-title="Gemini — Google" aria-label="Powiększ film Gemini" title="Powiększ">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+            </header>
+
+            <div class="video-stage">
+              <video class="case-video" controls playsinline preload="metadata" loop>
+                <source src="videos/gemini.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje odtwarzania wideo HTML5.
+              </video>
+            </div>
+          </article>
+
+          <!-- 4. Muse -->
+          <article class="llm-card">
+            <header class="llm-header">
+              <div class="llm-identity">
+                <div class="llm-logo llm-logo--muse" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <defs>
+                      <linearGradient id="museGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#0064E0"/>
+                        <stop offset="40%" stop-color="#00B4FF"/>
+                        <stop offset="72%" stop-color="#7B5CFA"/>
+                        <stop offset="100%" stop-color="#DF47B6"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="12" cy="12" r="8.25" stroke="url(#museGrad)" stroke-width="3.2"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="llm-name">Muse</h3>
+                  <p class="llm-maker">Meta AI</p>
+                </div>
+              </div>
+              <div class="llm-meta">
+                <span class="spec-pill">1:1 · 0:12 · Audio</span>
+                <button type="button" class="expand-btn" data-expand-video="videos/muse.mp4" data-expand-title="Muse — Meta AI" aria-label="Powiększ film Muse" title="Powiększ">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+            </header>
+
+            <div class="video-stage">
+              <video class="case-video" controls playsinline preload="metadata" loop>
+                <source src="videos/muse.mp4" type="video/mp4">
+                Twoja przeglądarka nie obsługuje odtwarzania wideo HTML5.
+              </video>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>AI Case Study · GPR OSP Kiszewo</span>
+      <span>ChatGPT · Claude · Gemini · Muse</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <h3 id="lightboxTitle" class="lightbox-title"></h3>
+        <button type="button" class="lightbox-close" data-close-lightbox aria-label="Zamknij podgląd">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <video id="lightboxVideo" controls playsinline loop></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
